@@ -1,0 +1,392 @@
+# Decap CMS configuration for NexaBridge Digital.
+# Every key here mirrors content/site.json. Keep both in sync when adding fields,
+# because Decap rewrites the whole file and drops any key it does not know about.
+
+backend:
+  name: github
+  repo: YOUR_GITHUB_USERNAME/nexabridge-website
+  branch: main
+  base_url: https://YOUR-PROJECT.vercel.app
+  auth_endpoint: api/auth
+
+site_url: https://YOUR-PROJECT.vercel.app
+display_url: https://YOUR-PROJECT.vercel.app
+media_folder: images/uploads
+public_folder: /images/uploads
+logo_url: /favicon.svg
+
+collections:
+  - name: site
+    label: Website content
+    label_singular: Website
+    files:
+      - name: content
+        label: All website content
+        file: content/site.json
+        format: json
+        fields:
+
+          - label: Brand
+            name: brand
+            widget: object
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Tagline, name: tagline, widget: string }
+              - { label: Descriptor (shown under the brand), name: descriptor, widget: string }
+
+          - label: Contact details
+            name: contact
+            widget: object
+            fields:
+              - { label: Email, name: email, widget: string }
+              - { label: Phone, name: phone, widget: string }
+              - { label: Address, name: address, widget: string }
+              - { label: Hours, name: hours, widget: string }
+              - { label: Instagram URL (leave blank to hide), name: instagram, widget: string, required: false }
+              - { label: LinkedIn URL (leave blank to hide), name: linkedin, widget: string, required: false }
+              - { label: Facebook URL (leave blank to hide), name: facebook, widget: string, required: false }
+              - { label: X URL (leave blank to hide), name: x, widget: string, required: false }
+              - { label: Web3Forms access key, name: web3formsKey, widget: string, hint: "Public form key from web3forms.com. Leave the placeholder until set up." }
+
+          - label: Form messages
+            name: forms
+            widget: object
+            fields:
+              - { label: Consent line under forms, name: privacy, widget: text }
+              - { label: Demo mode message, name: demoMessage, widget: text }
+              - { label: Error message, name: errorMessage, widget: text }
+
+          - label: Footer
+            name: footer
+            widget: object
+            fields:
+              - { label: Footer tagline, name: line, widget: text }
+              - { label: Disclaimer, name: disclaimer, widget: text }
+
+          - label: Home page
+            name: home
+            widget: object
+            fields:
+              - label: Hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Eyebrow, name: eyebrow, widget: string }
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+                  - { label: Primary button, name: primary, widget: string }
+                  - { label: Secondary button, name: secondary, widget: string }
+                  - { label: Microcopy, name: micro, widget: string }
+              - label: Who we are
+                name: intro
+                widget: object
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy (one paragraph per line), name: copy, widget: text }
+                  - { label: Button, name: cta, widget: string }
+              - label: Services introduction
+                name: servicesIntro
+                widget: object
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy, name: copy, widget: text }
+              - label: Why NexaBridge
+                name: why
+                widget: object
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy, name: copy, widget: text }
+                  - label: Points
+                    name: items
+                    widget: list
+                    fields:
+                      - { label: Title, name: title, widget: string }
+                      - { label: Text, name: text, widget: text }
+              - label: Approach introduction
+                name: approachIntro
+                widget: object
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy, name: copy, widget: text }
+                  - { label: Button, name: cta, widget: string }
+              - label: Projects introduction
+                name: projectsIntro
+                widget: object
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy, name: copy, widget: text }
+              - label: Industries we serve
+                name: industries
+                widget: object
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy, name: copy, widget: text }
+                  - label: Industries
+                    name: items
+                    widget: list
+                    fields:
+                      - { label: Title, name: title, widget: string }
+                      - { label: Text, name: text, widget: text }
+              - label: Toolkit
+                name: toolkit
+                widget: object
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy, name: copy, widget: text }
+                  - { label: Tools (one per line, only tools you genuinely use), name: tools, widget: text }
+                  - { label: Note, name: note, widget: string }
+              - label: Testimonial (fictional)
+                name: testimonial
+                widget: object
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: Quote, name: quote, widget: text }
+                  - { label: Name, name: name, widget: string }
+                  - { label: Role, name: role, widget: string }
+              - label: Closing call to action
+                name: cta
+                widget: object
+                fields:
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy, name: copy, widget: text }
+                  - { label: Primary button, name: primary, widget: string }
+                  - { label: Secondary button, name: secondary, widget: string }
+
+          - label: About page
+            name: about
+            widget: object
+            fields:
+              - label: Hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Eyebrow, name: eyebrow, widget: string }
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+                  - { label: Button, name: cta, widget: string }
+              - label: Our story
+                name: story
+                widget: object
+                fields:
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Copy (one paragraph per line), name: copy, widget: text }
+              - { label: Mission, name: mission, widget: text }
+              - { label: Vision, name: vision, widget: text }
+              - label: Values
+                name: values
+                widget: list
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Text, name: text, widget: text }
+              - { label: Philosophy line, name: philosophy, widget: text }
+              - label: Closing call to action
+                name: cta
+                widget: object
+                fields:
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Button, name: button, widget: string }
+              - label: Team (fictional)
+                name: team
+                widget: list
+                fields:
+                  - { label: Name, name: name, widget: string }
+                  - { label: Role, name: role, widget: string }
+                  - { label: Initials, name: initials, widget: string }
+                  - { label: Bio, name: bio, widget: text }
+
+          - label: Services
+            name: services
+            widget: object
+            fields:
+              - label: Services page hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+                  - { label: Button, name: cta, widget: string }
+              - label: Service pages
+                name: items
+                widget: list
+                fields:
+                  - { label: Slug (file name, do not change), name: slug, widget: hidden }
+                  - { label: Title, name: title, widget: string }
+                  - { label: One-line summary, name: summary, widget: string }
+                  - { label: Best for, name: bestFor, widget: text }
+                  - { label: Page headline, name: headline, widget: string }
+                  - { label: Description, name: description, widget: text }
+                  - { label: Deliverables (one per line), name: deliverables, widget: text }
+                  - { label: Business benefits (one per line), name: benefits, widget: text }
+                  - { label: Button, name: cta, widget: string }
+
+          - label: Our approach page
+            name: approach
+            widget: object
+            fields:
+              - label: Hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+              - label: Steps
+                name: steps
+                widget: list
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Text, name: text, widget: text }
+              - { label: How we keep projects on track (one per line), name: principles, widget: text }
+              - label: Closing call to action
+                name: cta
+                widget: object
+                fields:
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Button, name: button, widget: string }
+
+          - label: Projects and case studies
+            name: projects
+            widget: object
+            fields:
+              - label: Hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+              - { label: Disclaimer note, name: note, widget: text }
+              - label: Projects
+                name: items
+                widget: list
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Label (for example Fictional case study), name: label, widget: string }
+                  - { label: Category, name: category, widget: string }
+                  - { label: Overview, name: overview, widget: text }
+                  - { label: Problem, name: problem, widget: text }
+                  - { label: Approach, name: approach, widget: text }
+                  - { label: Tools, name: tools, widget: string }
+                  - { label: Outcome, name: outcome, widget: text }
+              - label: Closing call to action
+                name: cta
+                widget: object
+                fields:
+                  - { label: Heading, name: heading, widget: string }
+                  - { label: Button, name: button, widget: string }
+
+          - label: Insights
+            name: insights
+            widget: object
+            fields:
+              - label: Hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+              - { label: Categories (one per line), name: categories, widget: text }
+              - label: Published articles
+                name: articles
+                widget: list
+                fields:
+                  - { label: Slug (web address, do not change after publishing), name: slug, widget: string }
+                  - { label: Title, name: title, widget: string }
+                  - { label: Category, name: category, widget: string }
+                  - { label: Excerpt, name: excerpt, widget: text }
+                  - { label: Author, name: author, widget: string }
+                  - { label: Date, name: date, widget: string }
+                  - { label: Reading time, name: readingTime, widget: string }
+                  - { label: Body (one paragraph per line), name: body, widget: text }
+              - { label: Coming soon (one title per line), name: upcoming, widget: text }
+
+          - label: FAQ page
+            name: faq
+            widget: object
+            fields:
+              - label: Hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+              - label: Questions
+                name: items
+                widget: list
+                fields:
+                  - { label: Question, name: q, widget: string }
+                  - { label: Answer, name: a, widget: text }
+
+          - label: Contact page
+            name: contactPage
+            widget: object
+            fields:
+              - label: Hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+              - { label: Service options (one per line), name: serviceOptions, widget: text }
+              - { label: Budget options (one per line), name: budgetOptions, widget: text }
+              - { label: Timeline options (one per line), name: timelineOptions, widget: text }
+              - { label: Contact method options (one per line), name: methodOptions, widget: text }
+              - { label: Success message, name: successMessage, widget: text }
+
+          - label: Consultation page
+            name: consultationPage
+            widget: object
+            fields:
+              - label: Hero
+                name: hero
+                widget: object
+                fields:
+                  - { label: Headline, name: headline, widget: string }
+                  - { label: Subheading, name: sub, widget: text }
+              - { label: Format options (one per line), name: formatOptions, widget: text }
+              - { label: Success message, name: successMessage, widget: text }
+
+          - label: Page not found
+            name: notFound
+            widget: object
+            fields:
+              - { label: Headline, name: headline, widget: string }
+              - { label: Text, name: text, widget: text }
+              - { label: Primary button, name: primary, widget: string }
+              - { label: Secondary button, name: secondary, widget: string }
+
+          - label: Legal (drafts, need review)
+            name: legal
+            widget: object
+            fields:
+              - label: Privacy policy
+                name: privacy
+                widget: object
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Last updated, name: updated, widget: string }
+                  - { label: Draft notice, name: notice, widget: text }
+                  - label: Sections
+                    name: sections
+                    widget: list
+                    fields:
+                      - { label: Heading, name: h, widget: string }
+                      - { label: Text, name: p, widget: text }
+              - label: Terms of service
+                name: terms
+                widget: object
+                fields:
+                  - { label: Title, name: title, widget: string }
+                  - { label: Last updated, name: updated, widget: string }
+                  - { label: Draft notice, name: notice, widget: text }
+                  - label: Sections
+                    name: sections
+                    widget: list
+                    fields:
+                      - { label: Heading, name: h, widget: string }
+                      - { label: Text, name: p, widget: text }
