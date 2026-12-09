@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://YOUR-PROJECT.vercel.app/sitemap.xml
+Sitemap: https://nexabridgedigital.vercel.app/sitemap.xml
