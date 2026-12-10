@@ -118,7 +118,7 @@
 
   function renderFooter() {
     var c = C.contact;
-    var social = [["LinkedIn", c.linkedin], ["Instagram", c.instagram], ["Facebook", c.facebook], ["X", c.x]]
+    var social = [["WhatsApp", c.whatsapp ? "https://wa.me/" + c.whatsapp.replace(/\D/g, "") : ""], ["LinkedIn", c.linkedin], ["Instagram", c.instagram], ["Facebook", c.facebook], ["X", c.x]]
       .filter(function (s) { return s[1]; })
       .map(function (s) { return '<li><a href="' + esc(s[1]) + '" target="_blank" rel="noopener noreferrer">' + s[0] + "</a></li>"; })
       .join("");
@@ -379,6 +379,7 @@
       '<li><strong>Email</strong><a href="mailto:' + esc(c.email) + '">' + esc(c.email) + "</a></li>" +
       '<li><strong>Phone</strong><a href="tel:' + esc(c.phone.replace(/\s/g, "")) + '">' + esc(c.phone) + "</a></li>" +
       "<li><strong>Hours</strong><span>" + esc(c.hours) + "</span></li>" +
+      (c.whatsapp ? '<li><strong>WhatsApp</strong><a href="https://wa.me/' + esc(c.whatsapp.replace(/\D/g, "")) + '" target="_blank" rel="noopener noreferrer">' + esc(c.whatsapp) + "</a></li>" : "") +
       (c.instagram ? '<li><strong>Instagram</strong><a href="' + esc(c.instagram) + '" target="_blank" rel="noopener noreferrer">' + esc(handle) + "</a></li>" : "") +
       "</ul>";
   }
