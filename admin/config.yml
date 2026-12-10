@@ -46,6 +46,7 @@ collections:
               - { label: LinkedIn URL (leave blank to hide), name: linkedin, widget: string, required: false }
               - { label: Facebook URL (leave blank to hide), name: facebook, widget: string, required: false }
               - { label: X URL (leave blank to hide), name: x, widget: string, required: false }
+              - { label: WhatsApp number (digits with country code, e.g. 2348000000000, leave blank to hide), name: whatsapp, widget: string, required: false }
               - { label: Web3Forms access key, name: web3formsKey, widget: string, hint: "Public form key from web3forms.com. Leave the placeholder until set up." }
 
           - label: Form messages
