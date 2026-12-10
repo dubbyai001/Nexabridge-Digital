@@ -432,7 +432,7 @@
         var data = new FormData(form);
         data.append("access_key", key);
         data.append("from_name", C.brand.name);
-        data.append("subject", form.dataset.subject || "New website enquiry");
+        
 
         fetch("https://api.web3forms.com/submit", { method: "POST", body: data, headers: { Accept: "application/json" } })
           .then(function (r) { return r.json(); })
