@@ -5,15 +5,15 @@
     "descriptor": "Website Development • CRM Solutions • AI Automation • Digital Marketing • Business Technology"
   },
   "contact": {
-    "email": "nexabridge@gmail.com",
-    "phone": "+234 800 000 0000",
-    "address": "14 Adeola Odeku Street, Victoria Island, Lagos, Nigeria",
+    "facebook": "",
+    "phone": "+2348135011248",
+    "web3formsKey": "46f2b76c-fa8f-4a9a-bd4e-be7b70c6476e",
     "hours": "Monday to Friday, 9:00 to 17:00 WAT",
     "instagram": "https://instagram.com/dubbyjonathan",
-    "linkedin": "",
-    "facebook": "",
+    "address": "Adeola Odeku Street, Victoria Island, Lagos, Nigeria",
     "x": "",
-    "web3formsKey": "YOUR_WEB3FORMS_KEY"
+    "email": "nnadubeejiogu@gmail.com",
+    "linkedin": "www.linkedin.com/in/nnadubeejiogu"
   },
   "forms": {
     "privacy": "Your details are used only to reply to your enquiry.",
@@ -25,13 +25,34 @@
     "disclaimer": "NexaBridge Digital is a fictional company created for a portfolio project. All clients, testimonials, case studies, team members, and figures are fictional."
   },
   "home": {
-    "hero": {
-      "eyebrow": "DIGITAL SOLUTIONS. BUILT AROUND YOUR BUSINESS.",
-      "headline": "Bridging Business and Technology.",
-      "sub": "We design digital experiences, build intelligent business systems, and automate processes that help organizations operate smarter and grow with confidence.",
-      "primary": "Let’s Talk About Your Project",
-      "secondary": "Explore Our Services",
-      "micro": "Thoughtful solutions. Practical technology. Better business outcomes."
+    "approachIntro": {
+      "label": "HOW WE WORK",
+      "heading": "A clear process. A thoughtful partnership.",
+      "copy": "Every project begins with understanding. Our approach is designed to ensure that each solution is aligned with your objectives, carefully executed, and built with long-term value in mind.",
+      "cta": "Explore Our Approach"
+    },
+    "why": {
+      "label": "WHY NEXABRIDGE",
+      "heading": "Built around your business. Designed for what comes next.",
+      "copy": "The right digital solution does more than look impressive. It makes your business easier to understand, easier to manage, and better prepared to grow.",
+      "items": [
+        {
+          "title": "Business-first thinking",
+          "text": "We begin with your goals, challenges, and processes before recommending technology."
+        },
+        {
+          "title": "Thoughtful digital design",
+          "text": "We create clear, intuitive experiences that reflect your brand and serve your audience."
+        },
+        {
+          "title": "Connected systems",
+          "text": "We help bring tools, information, and workflows together to reduce unnecessary complexity."
+        },
+        {
+          "title": "Practical innovation",
+          "text": "We focus on technology that has a meaningful purpose, not innovation for its own sake."
+        }
+      ]
     },
     "intro": {
       "label": "WHO WE ARE",
@@ -44,41 +65,62 @@
       "heading": "Digital solutions for the way businesses work.",
       "copy": "From your first digital impression to the systems that power your operations, we help bring your business goals into focus."
     },
-    "why": {
-      "label": "WHY NEXABRIDGE",
-      "heading": "Built around your business. Designed for what comes next.",
-      "copy": "The right digital solution does more than look impressive. It makes your business easier to understand, easier to manage, and better prepared to grow.",
-      "items": [
-        { "title": "Business-first thinking", "text": "We begin with your goals, challenges, and processes before recommending technology." },
-        { "title": "Thoughtful digital design", "text": "We create clear, intuitive experiences that reflect your brand and serve your audience." },
-        { "title": "Connected systems", "text": "We help bring tools, information, and workflows together to reduce unnecessary complexity." },
-        { "title": "Practical innovation", "text": "We focus on technology that has a meaningful purpose, not innovation for its own sake." }
-      ]
-    },
-    "approachIntro": {
-      "label": "HOW WE WORK",
-      "heading": "A clear process. A thoughtful partnership.",
-      "copy": "Every project begins with understanding. Our approach is designed to ensure that each solution is aligned with your objectives, carefully executed, and built with long-term value in mind.",
-      "cta": "Explore Our Approach"
+    "cta": {
+      "heading": "Let’s build something meaningful.",
+      "copy": "Have a business challenge, a digital idea, or a system you would like to improve? Let’s explore how the right combination of strategy, design, and technology can help.",
+      "primary": "Start a Conversation",
+      "secondary": "Explore Our Services"
     },
     "projectsIntro": {
       "label": "SELECTED WORK",
       "heading": "Ideas brought to life through digital solutions.",
       "copy": "Explore selected projects that demonstrate our approach to digital design, business systems, and technology-driven problem-solving."
     },
+    "hero": {
+      "eyebrow": "DIGITAL SOLUTIONS. BUILT AROUND YOUR BUSINESS.",
+      "headline": "Bridging Business and Technology.",
+      "sub": "We design digital experiences, build intelligent business systems, and automate processes that help organizations operate smarter and grow with confidence.",
+      "primary": "Let’s Talk About Your Project",
+      "secondary": "Explore Our Services",
+      "micro": "Thoughtful solutions. Practical technology. Better business outcomes."
+    },
     "industries": {
       "label": "WHO WE SERVE",
       "heading": "Digital solutions for businesses with ambition.",
       "copy": "We work with organizations seeking to improve their digital presence, strengthen operations, and make technology work more effectively for their goals.",
       "items": [
-        { "title": "Startups & emerging businesses", "text": "Building a credible digital foundation from the start." },
-        { "title": "Professional services", "text": "Clear websites and client systems for consultants and advisers." },
-        { "title": "SMEs & growing businesses", "text": "Organized operations that keep pace with growth." },
-        { "title": "Technology companies", "text": "Clean handovers and reliable documentation for internal teams." },
-        { "title": "Consulting firms", "text": "Structured pipelines and follow-up that protect client relationships." },
-        { "title": "Educational organizations", "text": "Enquiry handling and admissions workflows that are easy to manage." },
-        { "title": "Nonprofit organizations", "text": "Efficient systems that make limited resources go further." },
-        { "title": "Service-based businesses", "text": "Booking, reminders, and follow-ups without manual effort." }
+        {
+          "title": "Startups & emerging businesses",
+          "text": "Building a credible digital foundation from the start."
+        },
+        {
+          "title": "Professional services",
+          "text": "Clear websites and client systems for consultants and advisers."
+        },
+        {
+          "title": "SMEs & growing businesses",
+          "text": "Organized operations that keep pace with growth."
+        },
+        {
+          "title": "Technology companies",
+          "text": "Clean handovers and reliable documentation for internal teams."
+        },
+        {
+          "title": "Consulting firms",
+          "text": "Structured pipelines and follow-up that protect client relationships."
+        },
+        {
+          "title": "Educational organizations",
+          "text": "Enquiry handling and admissions workflows that are easy to manage."
+        },
+        {
+          "title": "Nonprofit organizations",
+          "text": "Efficient systems that make limited resources go further."
+        },
+        {
+          "title": "Service-based businesses",
+          "text": "Booking, reminders, and follow-ups without manual effort."
+        }
       ]
     },
     "toolkit": {
@@ -93,12 +135,6 @@
       "quote": "NexaBridge took our scattered client records and turned them into one clear pipeline. Our team now knows exactly what to do next.",
       "name": "Chidi Eze",
       "role": "Operations Director, Brightpath Logistics (fictional)"
-    },
-    "cta": {
-      "heading": "Let’s build something meaningful.",
-      "copy": "Have a business challenge, a digital idea, or a system you would like to improve? Let’s explore how the right combination of strategy, design, and technology can help.",
-      "primary": "Start a Conversation",
-      "secondary": "Explore Our Services"
     }
   },
   "about": {
@@ -115,12 +151,30 @@
     "mission": "To help businesses strengthen their digital presence and operations through thoughtful, effective technology solutions.",
     "vision": "To become a trusted digital solutions partner for organizations seeking to build, improve, and scale their digital capabilities.",
     "values": [
-      { "title": "Clarity", "text": "We believe good solutions begin with clear understanding." },
-      { "title": "Integrity", "text": "We communicate honestly and approach every engagement with professionalism." },
-      { "title": "Purpose", "text": "We use technology to solve meaningful business problems." },
-      { "title": "Excellence", "text": "We pay attention to detail and strive for quality in every stage of our work." },
-      { "title": "Collaboration", "text": "We believe the best solutions emerge through thoughtful partnership." },
-      { "title": "Continuous improvement", "text": "We remain open to learning, adapting, and improving." }
+      {
+        "title": "Clarity",
+        "text": "We believe good solutions begin with clear understanding."
+      },
+      {
+        "title": "Integrity",
+        "text": "We communicate honestly and approach every engagement with professionalism."
+      },
+      {
+        "title": "Purpose",
+        "text": "We use technology to solve meaningful business problems."
+      },
+      {
+        "title": "Excellence",
+        "text": "We pay attention to detail and strive for quality in every stage of our work."
+      },
+      {
+        "title": "Collaboration",
+        "text": "We believe the best solutions emerge through thoughtful partnership."
+      },
+      {
+        "title": "Continuous improvement",
+        "text": "We remain open to learning, adapting, and improving."
+      }
     ],
     "philosophy": "Technology is most valuable when it serves people and business objectives.",
     "cta": {
@@ -128,10 +182,30 @@
       "button": "Start a Conversation"
     },
     "team": [
-      { "name": "Tobi Adeyemi", "role": "Founder and Lead Consultant", "initials": "TA", "bio": "Former operations lead with ten years of experience in business systems." },
-      { "name": "Amara Okafor", "role": "Head of Digital Delivery", "initials": "AO", "bio": "Oversees website and CRM projects from scoping to launch." },
-      { "name": "Tunde Bello", "role": "Automation Lead", "initials": "TB", "bio": "Designs and builds workflow integrations between business tools." },
-      { "name": "Ifeoma Nwosu", "role": "Marketing Strategist", "initials": "IN", "bio": "Runs digital campaigns and turns performance data into clear decisions." }
+      {
+        "name": "Tobi Adeyemi",
+        "role": "Founder and Lead Consultant",
+        "initials": "TA",
+        "bio": "Former operations lead with ten years of experience in business systems."
+      },
+      {
+        "name": "Amara Okafor",
+        "role": "Head of Digital Delivery",
+        "initials": "AO",
+        "bio": "Oversees website and CRM projects from scoping to launch."
+      },
+      {
+        "name": "Tunde Bello",
+        "role": "Automation Lead",
+        "initials": "TB",
+        "bio": "Designs and builds workflow integrations between business tools."
+      },
+      {
+        "name": "Ifeoma Nwosu",
+        "role": "Marketing Strategist",
+        "initials": "IN",
+        "bio": "Runs digital campaigns and turns performance data into clear decisions."
+      }
     ]
   },
   "services": {
@@ -142,59 +216,59 @@
     },
     "items": [
       {
-        "slug": "website-development",
-        "title": "Website Development",
-        "summary": "Digital experiences that make your business stand out.",
         "bestFor": "Businesses that need a professional online presence or a faster, clearer website.",
-        "headline": "Websites designed to make a lasting impression.",
-        "description": "Your website is more than an online address. It is an important part of how people discover, understand, and engage with your business. We design and develop modern, responsive websites that combine visual quality, usability, performance, and strategic communication.",
+        "summary": "Digital experiences that make your business stand out.",
+        "slug": "website-development",
+        "cta": "Let’s Build Your Website",
         "deliverables": "Business and corporate websites\nLanding pages and portfolio websites\nWebsite redesigns\nResponsive web design\nWebsite content structure\nUI/UX design\nWebsite optimization\nBasic technical SEO setup\nContact forms\nCMS implementation where appropriate",
+        "headline": "Websites designed to make a lasting impression.",
+        "title": "Website Development",
         "benefits": "A stronger digital presence\nClearer communication\nA better user experience\nImproved accessibility\nGreater mobile usability\nA professional brand presentation",
-        "cta": "Let’s Build Your Website"
+        "description": "Your website is more than an online address. It is an important part of how people discover, understand, and engage with your business. We design and develop modern, responsive websites that combine visual quality, usability, performance, and strategic communication."
       },
       {
-        "slug": "crm-solutions",
-        "title": "CRM Solutions",
-        "summary": "Turn customer relationships into organized business processes.",
         "bestFor": "Businesses tracking leads in spreadsheets, inboxes, or memory.",
-        "headline": "Organize your customer relationships. Strengthen your business processes.",
-        "description": "A well-structured CRM helps businesses understand their customers, manage opportunities, and maintain consistent communication. We help organizations configure and improve CRM systems around their operational needs.",
+        "summary": "Turn customer relationships into organized business processes.",
+        "slug": "crm-solutions",
+        "cta": "Explore CRM Solutions",
         "deliverables": "CRM setup and configuration\nContact and company management\nSales pipeline configuration\nLead management\nFollow-up task management\nCustomer lifecycle organization\nCRM data structuring\nReporting and dashboards\nCRM process documentation\nCRM workflow improvement",
+        "headline": "Organize your customer relationships. Strengthen your business processes.",
+        "title": "CRM Solutions",
         "benefits": "Better customer visibility\nOrganized sales processes\nImproved follow-up\nMore consistent records\nStronger operational coordination",
-        "cta": "Explore CRM Solutions"
+        "description": "A well-structured CRM helps businesses understand their customers, manage opportunities, and maintain consistent communication. We help organizations configure and improve CRM systems around their operational needs."
       },
       {
-        "slug": "ai-business-automation",
-        "title": "AI & Business Automation",
-        "summary": "Make repetitive work simpler and smarter.",
         "bestFor": "Teams repeating the same steps across tools every day.",
-        "headline": "Make your business workflows work smarter.",
-        "description": "Repetitive tasks and disconnected systems can create unnecessary complexity. We help businesses identify automation opportunities and build workflows that improve efficiency, consistency, and coordination.",
+        "summary": "Make repetitive work simpler and smarter.",
+        "slug": "ai-business-automation",
+        "cta": "Discuss Your Automation Needs",
         "deliverables": "Process mapping\nWorkflow automation\nAI-assisted workflows\nData synchronization\nAutomated notifications\nLead routing\nForm-to-CRM workflows\nReporting automation\nBusiness tool integrations\nAutomation documentation",
+        "headline": "Make your business workflows work smarter.",
+        "title": "AI & Business Automation",
         "benefits": "Reduced repetitive work\nImproved consistency\nFaster information flow\nFewer manual handoffs\nBetter process visibility",
-        "cta": "Discuss Your Automation Needs"
+        "description": "Repetitive tasks and disconnected systems can create unnecessary complexity. We help businesses identify automation opportunities and build workflows that improve efficiency, consistency, and coordination."
       },
       {
-        "slug": "digital-marketing",
-        "title": "Digital Marketing",
-        "summary": "Build visibility. Connect with the right audience.",
         "bestFor": "Businesses that run campaigns but cannot see which ones produce results.",
-        "headline": "Build a stronger digital presence. Reach the right audience.",
-        "description": "Digital marketing is most effective when it is aligned with your business objectives and audience. We help organizations improve their digital visibility and communicate their value through thoughtful strategies.",
+        "summary": "Build visibility. Connect with the right audience.",
+        "slug": "digital-marketing",
+        "cta": "Let’s Strengthen Your Digital Presence",
         "deliverables": "Digital marketing strategy\nContent planning\nSocial media content support\nBrand messaging\nCampaign planning\nLanding page optimization\nBasic SEO strategy\nMarketing workflow organization",
+        "headline": "Build a stronger digital presence. Reach the right audience.",
+        "title": "Digital Marketing",
         "benefits": "More consistent brand communication\nImproved digital visibility\nStronger audience engagement\nBetter campaign organization",
-        "cta": "Let’s Strengthen Your Digital Presence"
+        "description": "Digital marketing is most effective when it is aligned with your business objectives and audience. We help organizations improve their digital visibility and communicate their value through thoughtful strategies."
       },
       {
-        "slug": "technical-support-maintenance",
-        "title": "Technical Support & Maintenance",
-        "summary": "Keep your digital systems dependable.",
         "bestFor": "Businesses with a live website or system that cannot afford downtime.",
-        "headline": "Reliable support for your digital systems.",
-        "description": "Digital systems require regular attention to remain dependable. We provide technical support and maintenance services to help businesses keep their websites and digital systems operating effectively.",
+        "summary": "Keep your digital systems dependable.",
+        "slug": "technical-support-maintenance",
+        "cta": "Request Technical Support",
         "deliverables": "Website updates and content updates\nWebsite maintenance\nTechnical troubleshooting\nPerformance review\nPlugin and CMS updates\nBackups where supported\nSecurity maintenance\nTechnical documentation\nOngoing support arrangements",
+        "headline": "Reliable support for your digital systems.",
+        "title": "Technical Support & Maintenance",
         "benefits": "Improved system reliability\nReduced technical disruption\nBetter website performance\nMore dependable digital operations",
-        "cta": "Request Technical Support"
+        "description": "Digital systems require regular attention to remain dependable. We provide technical support and maintenance services to help businesses keep their websites and digital systems operating effectively."
       }
     ]
   },
@@ -204,11 +278,26 @@
       "sub": "We follow a structured, collaborative approach that connects business objectives with thoughtful execution."
     },
     "steps": [
-      { "title": "Discover", "text": "We understand your business, objectives, audience, challenges, and expectations." },
-      { "title": "Strategize", "text": "We identify the right solution, define priorities, and develop a clear project direction." },
-      { "title": "Design", "text": "We translate strategy into thoughtful digital experiences, systems, and workflows." },
-      { "title": "Build & Implement", "text": "We develop, configure, test, and implement the solution with attention to detail." },
-      { "title": "Optimize & Support", "text": "We review performance, identify improvements, and provide ongoing support where required." }
+      {
+        "title": "Discover",
+        "text": "We understand your business, objectives, audience, challenges, and expectations."
+      },
+      {
+        "title": "Strategize",
+        "text": "We identify the right solution, define priorities, and develop a clear project direction."
+      },
+      {
+        "title": "Design",
+        "text": "We translate strategy into thoughtful digital experiences, systems, and workflows."
+      },
+      {
+        "title": "Build & Implement",
+        "text": "We develop, configure, test, and implement the solution with attention to detail."
+      },
+      {
+        "title": "Optimize & Support",
+        "text": "We review performance, identify improvements, and provide ongoing support where required."
+      }
     ],
     "principles": "Project communication is clear and regular.\nClients are involved at each stage of decision-making.\nEvery deliverable is tested before handover.\nScope changes are agreed in writing before work begins.\nDocumentation is provided so your team can manage the solution.",
     "cta": {
@@ -305,17 +394,50 @@
       "sub": "Clear answers about how we work, what we offer, and how projects begin."
     },
     "items": [
-      { "q": "What does NexaBridge Digital do?", "a": "NexaBridge Digital provides website development, CRM solutions, AI and business automation, digital marketing, and technical support services designed to help businesses strengthen their digital presence and operations." },
-      { "q": "Who do you work with?", "a": "We support startups, SMEs, professional service businesses, and organizations seeking practical digital solutions." },
-      { "q": "Do you build custom websites?", "a": "Yes. Website projects can be tailored to the business, audience, requirements, and objectives." },
-      { "q": "Can you help implement a CRM?", "a": "Yes. CRM support can include system setup, contact organization, pipeline configuration, workflow structuring, reporting, and process documentation." },
-      { "q": "Do you provide business automation?", "a": "Yes. We help identify suitable workflows and configure practical automations using appropriate tools and integrations." },
-      { "q": "Can you work with our existing systems?", "a": "Where supported and technically feasible, we can assess existing platforms and help improve or connect them." },
-      { "q": "Do you provide ongoing maintenance?", "a": "Ongoing maintenance and support can be arranged according to the project’s requirements and agreed scope." },
-      { "q": "How does a project begin?", "a": "Projects begin with an enquiry and a discovery process to understand the business needs, objectives, requirements, and potential solution." },
-      { "q": "How much do your services cost?", "a": "Pricing depends on the scope, complexity, deliverables, and requirements of each project. Contact us for a tailored discussion." },
-      { "q": "How long does a project take?", "a": "Timelines depend on scope, complexity, content readiness, integrations, and feedback cycles." },
-      { "q": "Do you work with international businesses?", "a": "Our services are designed to be globally relevant. Availability and delivery arrangements are confirmed for each engagement." }
+      {
+        "q": "What does NexaBridge Digital do?",
+        "a": "NexaBridge Digital provides website development, CRM solutions, AI and business automation, digital marketing, and technical support services designed to help businesses strengthen their digital presence and operations."
+      },
+      {
+        "q": "Who do you work with?",
+        "a": "We support startups, SMEs, professional service businesses, and organizations seeking practical digital solutions."
+      },
+      {
+        "q": "Do you build custom websites?",
+        "a": "Yes. Website projects can be tailored to the business, audience, requirements, and objectives."
+      },
+      {
+        "q": "Can you help implement a CRM?",
+        "a": "Yes. CRM support can include system setup, contact organization, pipeline configuration, workflow structuring, reporting, and process documentation."
+      },
+      {
+        "q": "Do you provide business automation?",
+        "a": "Yes. We help identify suitable workflows and configure practical automations using appropriate tools and integrations."
+      },
+      {
+        "q": "Can you work with our existing systems?",
+        "a": "Where supported and technically feasible, we can assess existing platforms and help improve or connect them."
+      },
+      {
+        "q": "Do you provide ongoing maintenance?",
+        "a": "Ongoing maintenance and support can be arranged according to the project’s requirements and agreed scope."
+      },
+      {
+        "q": "How does a project begin?",
+        "a": "Projects begin with an enquiry and a discovery process to understand the business needs, objectives, requirements, and potential solution."
+      },
+      {
+        "q": "How much do your services cost?",
+        "a": "Pricing depends on the scope, complexity, deliverables, and requirements of each project. Contact us for a tailored discussion."
+      },
+      {
+        "q": "How long does a project take?",
+        "a": "Timelines depend on scope, complexity, content readiness, integrations, and feedback cycles."
+      },
+      {
+        "q": "Do you work with international businesses?",
+        "a": "Our services are designed to be globally relevant. Availability and delivery arrangements are confirmed for each engagement."
+      }
     ]
   },
   "contactPage": {
@@ -349,13 +471,34 @@
       "updated": "[INSERT DATE]",
       "notice": "DRAFT. This policy must be reviewed and customized by a qualified legal adviser before it is published.",
       "sections": [
-        { "h": "Introduction", "p": "NexaBridge Digital respects your privacy. This policy explains what information we collect through this website and how we use it." },
-        { "h": "Information you provide", "p": "When you submit an enquiry or consultation request, we collect the details you enter, such as your name, email address, company, and project information." },
-        { "h": "How we use information", "p": "We use your details only to reply to your enquiry, prepare a proposal, or arrange a consultation. We do not sell personal information." },
-        { "h": "Cookies and analytics", "p": "[INSERT DETAILS OF ANY ANALYTICS TOOL USED, OR STATE THAT NONE IS USED]" },
-        { "h": "Third-party services", "p": "Enquiry forms are processed by [INSERT FORM PROVIDER]. Hosting is provided by Vercel and source code is stored on GitHub." },
-        { "h": "Data retention and security", "p": "[INSERT RETENTION PERIOD]. We take reasonable steps to protect information, but no online service can guarantee complete security." },
-        { "h": "Your rights and contact", "p": "You may ask us to access, correct, or delete your information. Contact [INSERT CONTACT EMAIL] with your request." }
+        {
+          "h": "Introduction",
+          "p": "NexaBridge Digital respects your privacy. This policy explains what information we collect through this website and how we use it."
+        },
+        {
+          "h": "Information you provide",
+          "p": "When you submit an enquiry or consultation request, we collect the details you enter, such as your name, email address, company, and project information."
+        },
+        {
+          "h": "How we use information",
+          "p": "We use your details only to reply to your enquiry, prepare a proposal, or arrange a consultation. We do not sell personal information."
+        },
+        {
+          "h": "Cookies and analytics",
+          "p": "[INSERT DETAILS OF ANY ANALYTICS TOOL USED, OR STATE THAT NONE IS USED]"
+        },
+        {
+          "h": "Third-party services",
+          "p": "Enquiry forms are processed by [INSERT FORM PROVIDER]. Hosting is provided by Vercel and source code is stored on GitHub."
+        },
+        {
+          "h": "Data retention and security",
+          "p": "[INSERT RETENTION PERIOD]. We take reasonable steps to protect information, but no online service can guarantee complete security."
+        },
+        {
+          "h": "Your rights and contact",
+          "p": "You may ask us to access, correct, or delete your information. Contact [INSERT CONTACT EMAIL] with your request."
+        }
       ]
     },
     "terms": {
@@ -363,13 +506,34 @@
       "updated": "[INSERT DATE]",
       "notice": "DRAFT. These terms must be reviewed and customized by a qualified legal adviser before they are published.",
       "sections": [
-        { "h": "Introduction", "p": "These terms apply to your use of the NexaBridge Digital website and to any enquiry you submit through it." },
-        { "h": "Services and scope", "p": "Services are described on this website for general information. The scope, deliverables, and fees for any engagement are agreed in writing before work begins." },
-        { "h": "Client responsibilities", "p": "Clients provide timely information, content, and feedback required to complete agreed work." },
-        { "h": "Payment terms", "p": "[INSERT PAYMENT TERMS]" },
-        { "h": "Intellectual property", "p": "[INSERT IP OWNERSHIP TERMS FOR DELIVERABLES]" },
-        { "h": "Limitation of liability", "p": "[INSERT LIMITATION OF LIABILITY CLAUSE]" },
-        { "h": "Governing law and contact", "p": "[INSERT GOVERNING LAW AND JURISDICTION]. Questions about these terms can be sent to [INSERT CONTACT EMAIL]." }
+        {
+          "h": "Introduction",
+          "p": "These terms apply to your use of the NexaBridge Digital website and to any enquiry you submit through it."
+        },
+        {
+          "h": "Services and scope",
+          "p": "Services are described on this website for general information. The scope, deliverables, and fees for any engagement are agreed in writing before work begins."
+        },
+        {
+          "h": "Client responsibilities",
+          "p": "Clients provide timely information, content, and feedback required to complete agreed work."
+        },
+        {
+          "h": "Payment terms",
+          "p": "[INSERT PAYMENT TERMS]"
+        },
+        {
+          "h": "Intellectual property",
+          "p": "[INSERT IP OWNERSHIP TERMS FOR DELIVERABLES]"
+        },
+        {
+          "h": "Limitation of liability",
+          "p": "[INSERT LIMITATION OF LIABILITY CLAUSE]"
+        },
+        {
+          "h": "Governing law and contact",
+          "p": "[INSERT GOVERNING LAW AND JURISDICTION]. Questions about these terms can be sent to [INSERT CONTACT EMAIL]."
+        }
       ]
     }
   }
