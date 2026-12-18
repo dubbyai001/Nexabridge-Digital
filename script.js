@@ -432,7 +432,18 @@
         var data = new FormData(form);
         data.append("access_key", key);
         data.append("from_name", C.brand.name);
-        
+        // Also send the enquiry to n8n. The Web3Forms flow below is unchanged.
+var payload = {};
+new FormData(form).forEach(function (value, key) {
+  if (key !== "botcheck") payload[key] = value;
+});
+fetch("https://dubbysocialsaitest.duckdns.org/webhook/nexabridge-lead", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify(payload)
+}).catch(function () {
+  // If n8n is unreachable, the visitor still gets the Web3Forms confirmation.
+});
 
         fetch("https://api.web3forms.com/submit", { method: "POST", body: data, headers: { Accept: "application/json" } })
           .then(function (r) { return r.json(); })
