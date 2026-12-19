@@ -337,6 +337,7 @@
       { name: "name", label: "Full name", type: "text", required: true, auto: "name" },
       { name: "email", label: "Business email", type: "email", required: true, auto: "email" },
       { name: "company", label: "Company or organization", type: "text", auto: "organization" },
+      { name: "job_title", label: "Job title", type: "text", auto: "organization-title" },
       { name: "phone", label: "Phone number", type: "tel", auto: "tel" },
       { name: "service", label: "Service of interest", type: "select", required: true, options: lines(cp.serviceOptions) },
       { name: "budget", label: "Project budget", type: "select", options: lines(cp.budgetOptions) },
